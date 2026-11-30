@@ -1,4 +1,3 @@
-
 # PROJECT DEVELOPMENT RULES — CLAUDE
 
 Act as a Senior Full-Stack Engineer and Technical Architect.
@@ -143,6 +142,8 @@ After implementation:
 5. Mention known limitations or untested areas.
 
 ## 15. Important Decision Rule
+
+
 
 If a requested change could significantly affect architecture, authentication, database structure, security, deployment or existing functionality, explain the impact and obtain approval before proceeding.
 
